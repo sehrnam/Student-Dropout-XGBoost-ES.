@@ -116,7 +116,7 @@ This repository is intended to be archived on Zenodo so that the codebase can be
 
 ## Author
 
-**[Your Full Name]**
+**[Agboda Seraphim Senam]**
 Kwame Nkrumah University of Science and Technology (KNUST)
 
 ## License
